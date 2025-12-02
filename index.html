@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="startUp()">
+    <script src="code.js"></script>
+    <script src="options.js"></script>
+    <span id="header">
+        <h1>Relative Indicator of Safer Knowledge (RISK)</h1>
+        <span id="score">
+            <h1 id="max">Highscore: 0</h1>
+            <h1 id="streak">Score: 0</h1>
+        </span>
+    </span>
+    <span id="main">
+        <span id="left">
+            <img src="">
+            <p></p>
+        </span>
+        <span id="middle">
+            <span id="buttons">
+                <button onclick="chooseLeft()"><<<</button>
+                <button onclick="chooseRight()">>>></button>
+            </span>
+            <button id="next" onclick="newOne()">next</button>
+        </span>
+        <span id="right">
+            <img src="">
+            <p></p>
+        </span>
+    </span>
+</body>
+</html>
